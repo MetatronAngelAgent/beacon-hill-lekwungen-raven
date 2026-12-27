@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://unpkg.com/@inkeep/open-knowledge@latest/dist/schemas/v0/config.project.schema.json
+# OpenKnowledge — project configuration for beacon-hill-lekwungen-raven
+
+content:
+  dir: content
+
+# Suggested lifecycle (optional pattern)
+# content/external-sources/ — raw content fetched from URLs, PDFs
+# content/research/ — analysis and synthesis
+# content/articles/ — canonical knowledge
+
+# This project uses domain folders directly under content/:
+#   place/, peoples/, law/, haida/, tlingit/, raven/, comparative/

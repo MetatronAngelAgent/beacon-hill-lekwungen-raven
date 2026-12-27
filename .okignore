@@ -1,0 +1,4 @@
+# .okignore — paths to exclude from OpenKnowledge document index
+# Uses gitignore syntax
+
+# Exclude nothing by default; all .md files under content/ are indexed
