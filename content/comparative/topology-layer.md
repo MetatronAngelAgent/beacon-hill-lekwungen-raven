@@ -1,87 +1,79 @@
 ---
 type: concept
 title: Topology Layer
-description: Narrative structure and topology analysis of Raven light stories across traditions.
-tags: [comparative, topology, narrative-structure, haida, tlingit, raven, story-architecture]
+description: Narrative structure, spatial bounding, and topological analysis of how Beacon Hill / Meegan has been bounded, named, mapped, owned, and spiritually ordered across eras.
+tags: [topology, spatial, bounding, mapping, ownership, spiritual-ordering, colonial, indigenous]
 generated: 2026-12-27
 sources:
-  - https://theearthstoriescollection.org/en/how-raven-brought-light-to-the-world
-  - https://en.wikisource.org/wiki/Tlingit_Myths_and_Texts/Raven
-  - https://en.wikisource.org/wiki/Myths_and_Legends_of_British_North_America/Raven_and_Moon-woman_(Haida)
-  - https://pages.hmc.edu/beckman/western/raven.htm
-  - https://mythosatlas.com/stories/raven-steals-the-light
+  - https://www.songheesnation.ca/community/l-k-ng-n-traditional-territory
+  - https://ied.sd61.bc.ca/wp-content/uploads/sites/112/2020/11/Lekwungen-People-and-Territory.pdf
+  - https://www.fbhp.ca/Lekwungen-History
+  - https://ojs.library.ubc.ca/index.php/bcstudies/article/view/196312
+  - https://www.crd.ca/programs-services/arts-culture/find-landmarks-public-art/signs-lekwungen-beacon-hill-lookout-site
+  - https://apps.gov.bc.ca/pub/bcgnws/names/12530.html
 ---
 
 # Topology Layer
 
-This layer analyzes the narrative structure and topology of Raven light stories.
+This layer examines how the same physical space has been bounded, named, mapped, owned, and spiritually ordered across eras.
 
-## Core Narrative Topology
+## Indigenous Seasonal Topology
 
-The shared story topology across Haida and Tlingit traditions follows this structure:
+### Pre-Colonial Spatial Organization
 
-### Act 1: The Dark World
+- **Seasonal camps**: Lekwungen people moved through their territory according to seasonal rounds. Meegan was a seasonal camp for camas gathering and a defensive site during times of war. It was not "owned" in the colonial sense, but was accessed through kinship, stewardship, and seasonal rights.
+- **Family-owned camas plots**: Camas meadows were managed by families. These were not "private property" but stewardship responsibilities passed through kinship.
+- **Defensive topology**: The palisaded village at the base of the hill created a defensive topology—protecting people and resources during conflict.
+- **Burial cairns as spiritual landmarks**: Cairns marked ancestral presence and constituted the spiritual ordering of the hill. These were not "property markers" but connections between living, dead, and land.
+- **Place names as spatial knowledge**: Names like Meegan ("warmed by the sun") encoded spatial knowledge—where to sit, when the sun warmed the slope, how the land related to daily life.
 
-- **State**: World is entirely dark.
-- **Condition**: Light is hoarded. No one has it.
-- **Inciting incident**: Raven decides to get light.
+### Spiritual Ordering
 
-### Act 2: The Infiltration
+- **Sun-warmed slope**: The seaward slope's orientation created a specific relationship with solar energy. This was not just meteorological but spiritual—people sat to have their bellies warmed.
+- **Reef net fishing**: The offshore waters created a fishing topology. The palisaded village's location was tied to fishing access.
+- **Camas prairie as food topology**: The meadows constituted a food topology—where, when, and how camas was harvested, processed, and traded.
 
-- **Disguise**: Raven transforms (needle/dirt/child form).
-- **Entry**: Raven enters the keeper's household.
-- **Embedding**: Raven is born to/raised by the keeper's daughter.
+## Colonial Survey and Park Boundaries
 
-### Act 3: The Request-Response Sequence
+### Colonial Topological Transformation
 
-Raven repeatedly asks for the light boxes. The keeper responds.
+- **Park reservation (1858)**: Sir James Douglas drew a boundary around the hill, creating a new topological category: "park." This boundary was not based on Lekwungen use patterns but on colonial administrative logic.
+- **Survey and mapping**: The hill was surveyed, mapped, and incorporated into colonial cartographic systems. Indigenous place names were recorded as "historical" but not legally operative.
+- **Beacon placements**: Navigation beacons created a new topological function—maritime orientation. The hill became a navigation landmark, not a living place.
+- **Development history**: Pathways, landscaping, and infrastructure further transformed the topological structure of the hill. Indigenous features were destroyed or buried.
 
-#### Sub-sequence A: Moon and Stars
+### Colonial Boundary Logic
 
-- Raven asks for the first box. It releases moon or stars.
-- Raven asks for the second box. It releases the other.
+- **Fixed vs. seasonal**: Colonial boundaries are fixed and permanent. Indigenous use boundaries were flexible and seasonal.
+- **Public vs. private**: Colonial law created a "public park" category. This was different from both private property and Indigenous stewardship.
+- **Exclusion vs. inclusion**: The park was "open to all" in theory but excluded Lekwungen stewardship in practice.
 
-#### Sub-sequence B: The Daylight Box
+## Contemporary Hybrid Claims and Co-Management
 
-- Raven asks for the final box containing daylight.
-- The keeper hesitates or resists.
-- Raven's reaction (crying/persuasion/anger) triggers release.
+### Contemporary Topological Negotiation
 
-### Act 4: The Escape
+- **Signs of Lekwungen**: Seven spindle whorl sculptures create a new topological layer—public recognition of Indigenous presence within colonial park space. The Beacon Hill "Lookout" site marker is one of these.
+- **Cairn reconstruction (1986)**: The Royal BC Museum's reconstruction of burial cairns created a new topological feature—restored Indigenous spiritual markers within a colonial park.
+- **Ongoing claims**: Songhees and Xwsepsum Nations assert ongoing relationship to Meegan. This creates a hybrid topology—colonial park boundaries overlaid with Indigenous claims of stewardship and title.
+- **Co-management frameworks**: Contemporary frameworks seek co-existence. The park is managed by the City of Victoria, but Indigenous nations assert ongoing relationship and seek greater recognition.
 
-- Raven seizes the light.
-- Raven escapes through the smoke hole.
-- Light spreads across the world.
+### Topological Synthesis
 
-## Topological Differences
+The same physical space carries multiple topological layers simultaneously:
+1. **Lekwungen seasonal/stewardship topology**: Still claimed and practiced, though disrupted
+2. **Colonial park topology**: Legally operative, administratively managed
+3. **Heritage recognition topology**: Public markers and reconstructed features
+4. **Contemporary Indigenous claims topology**: Active assertions of title and relationship
 
-### Haida Topology
+These layers do not fully overlap or coincide. The collision between them is the ongoing topological reality of Beacon Hill / Meegan.
 
-- **4-box structure**: Aurora → Stars → Moon → Sun. Gradual release.
-- **Persuasion mechanism**: Raven must beg and "play" with each box.
-- **Raven's form at escape**: Grabs sun in beak, flies out as raven.
-- **Aftermath**: Raven's feathers turn black from smoke.
+## Links
 
-### Tlingit Topology
+- See [Ontology Layer](../comparative/ontology-layer.md) for worldview analysis.
+- See [Epistemology Layer](../epistemology-layer.md) for evidence status.
+- See [Colonial Transformation](../place/colonial-transformation.md) for colonial history.
+- See [Ongoing Legal Consequences](../law/ongoing-legal-consequences.md) for contemporary legal context.
 
-- **3-stage structure**: Moon → Stars → Complete Daylight. Sudden full release.
-- **Crying mechanism**: Raven's crying elicits release. Fishermen's refusal triggers anger.
-- **Raven's form at escape**: Opens the box; light shoots over the world; fishermen become animals.
-
-### Convergent Evolution
-
-Both topologies share the four-part skeleton:
-1. Dark world → 2. Infiltration → 3. Request sequence → 4. Escape.
-
-The differences in box count, release mechanism, and escape aftermath show how each tradition adapted the shared kernel to their cultural logic.
-
-## Structural Links to Concept Files
-
-- See [Haida Raven Steals the Light](../haida/haida-raven-light.md) for Haida narrative.
-- See [Tlingit Raven Steals the Light](../tlingit/tlingit-raven-light.md) for Tlingit narrative.
-- See [Haida vs Tlingit Light Comparison](../haida-vs-tlingit-light.md) for direct comparison.
-- See [Raven Trickster Archetype](../raven/raven-trickster-archetype.md) for the archetype in structure.
-
-## Conclusion
-
-The shared narrative topology reveals a common ancestral story. The divergent structural elements show cultural adaptation. Both traditions maintain the core four-act skeleton while varying the details to reflect their unique worldviews.
+[^1]: Lekwungen People and Territory (SD61) and Songhees Nation.
+[^2]: Friends of Beacon Hill Park history.
+[^3]: BC Studies "Camas Nullius?" and colonial park records.

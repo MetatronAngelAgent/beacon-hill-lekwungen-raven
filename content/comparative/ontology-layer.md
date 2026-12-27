@@ -1,67 +1,90 @@
 ---
 type: concept
 title: Ontology Layer
-description: Ontological analysis of worldview differences between Lekwungen, Haida, and Tlingit traditions.
-tags: [comparative, ontology, worldview, lekwungen, haida, tlingit, cosmology]
+description: Ontological analysis of Indigenous relational ontologies versus colonial cadastral and legal ontologies, traced through the collision of worldviews at Beacon Hill / Meegan.
+tags: [ontology, relational, colonial, cadastral, property, collision, worldview]
 generated: 2026-12-27
 sources:
   - https://www.songheesnation.ca/community/l-k-ng-n-traditional-territory
   - https://ied.sd61.bc.ca/wp-content/uploads/sites/112/2020/11/Lekwungen-People-and-Territory.pdf
-  - https://en.wikisource.org/wiki/Tlingit_Myths_and_Texts/Raven
   - https://sacred-texts.com/nam/nw/tmt/tmt135.htm
+  - https://www2.gov.bc.ca/gov/content/government/about-ministries-organizations/ministries/culture-tourism-and-art/royal-bc-museum
+  - https://ojs.library.ubc.ca/index.php/bcstudies/article/view/196312
+  - https://www.fbhp.ca/Canas-Country
+  - https://www.fbhp.ca/Lekwungen-History
 ---
 
 # Ontology Layer
 
-This layer analyzes the ontological differences between the traditions.
+This layer contrasts Indigenous relational ontologies with colonial cadastral and legal ontologies that treated the same land as empty or alienable.
 
-## Lekwungen Ontology
+## Indigenous Relational Ontology
 
-- **Place-based**: Identity and meaning are rooted in specific places like Meegan/Beacon Hill.[^1]
-- **Cultivation as world-making**: Camas cultivation is not just food production but world-creation.[^1]
-- **Burial as connection**: Burial cairns connect the living, dead, and land.[^1]
-- **Sun as life-source**: "Warmed by the sun" (Meegan) expresses dependence on solar energy for life.[^1]
+### Humans, Land, and Spirit Beings as Interconnected
 
-## Haida Ontology
+- **Place-based identity**: Lekwungen identity is rooted in specific places like Meegan / Beacon Hill. The land is not "property" but kin, ancestor, and teacher.[^1]
+- **Animals as relatives**: Raven, salmon, deer, and other beings are not "resources" but relatives, teachers, and knowledge-holders. The boundary between human and animal is permeable.[^2]
+- **Transformability**: Humans, animals, and land are understood as capable of transformation. Raven stories explicitly demonstrate this: Raven changes form, the land changes through cultivation, people's relationships to place change over time.[^3]
+- **Seasonal cycles**: Reality is constituted by seasonal patterns—camas harvest, salmon runs, berry picking, burial ceremonies. These cycles create meaning and order.[^4]
+- **Spiritual ordering**: The land is spiritually ordered. Burial cairns, place names, and narrative landmarks constitute this ordering. "Warmed by the sun" (Meegan) expresses a relationship to solar energy as life-source, not a measurable quantity.[^1]
 
-- **Light as gift**: Light is not inherent but must be acquired through Raven's trickster journey.[^2]
-- **Transformation as ontology**: Shape-shifting reflects a fluid ontology where boundaries between human/animal/natural are permeable.[^2]
-- **Narrative as reality**: The story itself constitutes the world. The light-stealing event is not just a myth but an origin event.[^2]
-- **Raven as boundary-crosser**: Raven traverses between darkness/light, animal/human, hidden/revealed.[^2]
+### Key Principles
 
-## Tlingit Ontology
+- **Reciprocity**: Humans have responsibilities to the land and its beings. The land provides; humans care.[^5]
+- **Stewardship as relationship**: Land stewardship is not "management" but ongoing relationship. The Signs of Lekwungen program represents a contemporary expression of this principle.[^5]
+- **Intergenerational knowledge**: Knowledge is passed across generations through place, story, and practice. Meegan's name and meaning survive because each generation re-learns and re-embodies it.
 
-- **Light as entitlement**: Light belongs by right but is hoarded. Raven's theft restores natural order.[^3]
-- **Lineage and access**: Only high-caste people knew Raven's story properly. Lineage determines knowledge access.[^3]
-- **Crying as agency**: Raven's crying is a legitimate form of agency. It moves the story forward.[^3]
-- **World-order restoration**: The full release of daylight restores cosmic order that darkness had disrupted.[^3]
+## Colonial Cadastral and Legal Ontology
 
-## Cross-Cultural Ontological Differences
+### Land as Empty / Alienable
 
-### Access to Knowledge
+- **Terra nullius logic**: To colonial law, the land was "empty" or "waste" because it did not match British conceptions of improvement, enclosure, and private property.[^6]
+- **Cadastral survey**: The land was divided into parcels, surveyed, and registered. Indigenous place names, features, and meanings were erased or recorded as "historical" but not legally operative.[^6]
+- **Park as enclosure**: The park reservation was a unique form of enclosure. Unlike reserves (which were intended to confine Indigenous peoples), parks were open to all. This was a distinct colonial legal category.[^6]
+- **Private property**: Land could be bought, sold, and granted. This contradicted Indigenous principles of relational connection and stewardship.[^6]
 
-- **Lekwungen**: Knowledge (of camas cultivation, place names) comes from relationship to land. It is shared through observation and practice.
-- **Haida**: Knowledge of the light story comes through Raven's trickster journey. It is shared through oral telling.
-- **Tlingit**: Knowledge of the light story is restricted to high-caste people. It is shared within elite circles.
+### Key Legal Principles
 
-### Relationship to Power
+- **Improvement = ownership**: Under British law, "improving" land (fencing, farming, building) created ownership claims. Camas cultivation was not recognized as "improvement" in the legal sense, or was re-interpreted as "waste" that could be taken.[^6]
+- **Park as public good**: The park was reserved for "the public." This "public" was defined by colonial authority—not inclusively, but as colonial and later civic power.[^6]
+- **Extinguishment**: The legal goal was often "extinguishment" of Indigenous title, not co-existence. This shaped park creation and land dispossession.[^7]
 
-- **Lekwungen**: Power is distributed across the land and its custodians (the Lekwungen people). Colonial power disrupted this.
-- **Haida**: Raven gains power through trickery. The old man's power is absolute until Raven disrupts it.
-- **Tlingit**: Power is stratified. Only elite lineage has access to the sacred story. Raven's trickery challenges this stratification.
+## Collision of Ontologies at Beacon Hill / Meegan
 
-### Nature of Reality
+### The Park as Ontological Disruption
 
-- **Lekwungen**: Reality is place-based and seasonal. Camas cycles, burial cycles, and solar patterns constitute reality.
-- **Haida**: Reality is transformative. The light-stealing event changes the fundamental nature of the world from dark to light.
-- **Tlingit**: Reality is ordered but can be disrupted. Raven's theft restores the proper order of light over darkness.
+- **From cultivation to park**: Camas meadows that expressed Lekwungen relational ontology (stewardship, seasonal cycles, camas as kin) were declared a "public park" expressing a colonial cadastral ontology (land as public good, empty of Indigenous rights). This was not a neutral reclassification—it was a transfer of ontological authority.[^7]
+- **Treaty violation**: The Douglas Treaties promised reservation of cultivated fields. The park creation violated this promise from within the same colonial legal framework. The "park" was a different legal category that allowed dispossession while appearing benevolent.[^7]
+- **Ongoing ontological conflict**: Contemporary debates about Meegan / Beacon Hill continue this collision. Indigenous nations assert their relational ontology (stewardship, title, cultural continuity). Colonial legal frameworks still largely operate under the cadastral logic established 150+ years ago. Reconciliation involves ontological as well as legal change.[^7]
+
+### Specific Points of Collision
+
+| Indigenous Ontology | Colonial Ontology | Collision Outcome |
+|---|---|---|
+| Land as kin / ancestor | Land as property / resource | Dispossession under "public park" category |
+| Cyclical, seasonal reality | Linear, fixed boundaries | Seasonal camas cultivation declared "unused waste" |
+| Raven as relative / transformer | Raven as symbol / mascot | Sacred narrative erased or trivialized |
+| Stewardship as responsibility | Park as "open to all" | Indigenous stewardship excluded from management |
+| Place names as living knowledge | Place names as "historical" | Names persisted in Lekwungen but not legally operative |
+| Intergenerational knowledge transmission | Fixed legal categories | Knowledge transmission interrupted by colonial disruption |
+
+## Epistemological Status of Ontological Claims
+
+- **Indigenous ontology**: Based on living knowledge-keepers, oral tradition, and intergenerational knowledge transmission. Highest epistemological weight for claims about Lekwungen worldview.[^1]
+- **Colonial cadastral ontology**: Based on British colonial law, survey records, and park administration documents. These are legally operative but reflect the perspective of the acquiring power, not Indigenous reality.[^6][^7]
+- **Scholarly analysis**: Historical and legal analysis of the collision (e.g., BC Studies "Camas Nullius?") provides analytical synthesis. These are valuable but second-order interpretations.[^6][^7]
 
 ## Links
 
-- See [Etymology Layer](../etymology-layer.md) for word origins.
-- See [Haida vs Tlingit Light Comparison](../haida-vs-tlingit-light.md) for the comparative analysis.
-- See [Place domain](../place/) for the Lekwungen ontological connection to place.
+- See [Epistemology Layer](../epistemology-layer.md) for evidence status of knowledge claims.
+- See [Place domain](../place/) for situated ontological analysis.
+- See [Law domain](../law/) for legal mechanisms of ontology transfer.
+- See [Comparative domain](../comparative/) for cross-cultural ontology comparisons.
 
-[^1]: Lekwungen People and Territory (School District 61), https://ied.sd61.bc.ca/wp-content/uploads/sites/112/2020/11/Lekwungen-People-and-Territory.pdf
-[^2]: Comparative analysis of Haida and Tlingit oral traditions.
-[^3]: Sacred Texts Archive, "Tlingit Myths and Texts: Abstracts," https://sacred-texts.com/nam/nw/tmt/tmt135.htm
+[^1]: Living knowledge from Songhees Nation and Lekwungen people.
+[^2]: Lekwungen relational ontology as documented by community and SD61 territory PDF.
+[^3]: Raven stories demonstrating transformability.
+[^4]: Seasonal cycles constituting Lekwungen reality.
+[^5]: Reciprocity and Signs of Lekwungen program.
+[^6]: British colonial law, survey, and park creation.
+[^7]: Ongoing legal and ontological conflict at Beacon Hill.
