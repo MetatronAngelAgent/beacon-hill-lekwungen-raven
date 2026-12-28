@@ -2,7 +2,7 @@
 type: index
 title: Beacon Hill / Lekwungen / Raven Knowledge Corpus
 description: Open Knowledge Format corpus covering Beacon Hill/Meegan, Lekwungen peoples, British colonial law, Raven oral histories & spiritual significance across Northwest Coast traditions, comparative antiquity, and analytical layers.
-tags: [index, beacon-hill, lekwungen, raven, haida, tlingit, indigenous-knowledge, comparative, antiquity]
+tags: [index, beacon-hill, lekwungen, raven, haida, tlingit, indigenous-knowledge, comparative, antiquity, epistemology]
 generated: 2026-12-27
 sources:
   - https://www.songheesnation.ca/community/l-k-ng-n-traditional-territory
@@ -51,13 +51,23 @@ Folder: [content/raven/](content/raven/)
 
 - [Raven Trickster Archetype](content/raven/raven-trickster-archetype.md) — Core traits across Northwest Coast traditions.
 - [Raven Spiritual Significance](content/raven/raven-spiritual-significance.md) — Cosmological role, cultural role, contemporary relevance.
-- [Coast Salish Raven](content/raven/coast-salish-raven.md) — Raven as guardian spirit in southern traditions.
-- [Haida Raven Tradition](content/raven/haida-raven-tradition.md) — Nankil'slas, central crest figure and trickster.
-- [Tlingit Raven Tradition](content/raven/tlingit-raven-tradition.md) — Yéil, culture hero and trickster, world-maker.
-- [Tsimshian Raven Tradition](content/raven/tsimshian-raven-tradition.md) — Txamsem / We-gyet, transformer and culture bringer.
-- [Kwakwaka'wakw Raven](content/raven/kwakwaka'wakw-raven.md) — Raven appears but is less central than Haida/Tlingit/Tsimshian.
-- [Raven Esoteric and Philosophical Traditions](content/raven/esoteric-philosophical-symbolic.md) — Alchemy, hermetics, philosophical dimensions, symbolic synthesis.
+- [Coast Salish Raven](content/raven/nw-coast/coast-salish-straits.md) — Raven as guardian spirit in southern traditions.
+- [Haida Nankilslas](content/raven/nw-coast/haida-nankilslas.md) — Central crest figure and trickster, culture hero.
+- [Tlingit Yeil](content/raven/nw-coast/tlingit-yeil.md) — Culture hero and trickster, world-maker.
+- [Tsimshian Txamsem](content/raven/nw-coast/tsimshian-txamsem.md) — Transformer and culture bringer.
+- [Other Northwest Coast](content/raven/nw-coast/other-nw-coast.md) — Kwakwaka'wakw, Nuxalk, and related traditions.
+- [Arctic Indigenous](content/raven/other-indigenous/arctic-inuit-yupik.md) — Raven in Inuit and Yupik traditions.
+- [Plains and Southwest](content/raven/other-indigenous/plains-southwest-apache.md) — Raven and crow in Plains Apache and Southwest traditions.
+- [California Indigenous](content/raven/other-indigenous/california-basin.md) — Raven in Central and Southern California traditions.
+- [Historical Old World: Norse](content/raven/historical-old-world/norse-huginn-muninn.md) — Odin's ravens Huginn (Thought) and Muninn (Memory).
+- [Historical Old World: Celtic](content/raven/historical-old-world/celtic-morrigan-badb-bran.md) — Morrigan, Badb, and Bran.
+- [Historical Old World: Greco-Roman](content/raven/historical-old-world/greco-roman-apollo.md) — Apollo's raven, solar messenger.
+- [Historical Old World: Mesopotamian](content/raven/historical-old-world/mesopotamian-flood-omens.md) — Flood omens and divine birds.
+- [Historical Old World: East Asian](content/raven/historical-old-world/east-asian-three-legged-crow.md) — Three-legged crow as solar deity.
+- [Shamanic Psychopomp](content/raven/spiritual-occult-esoteric/shamanic-psychopomp.md) — Raven as soul-guide and psychopomp.
+- [Modern Occult and Neopagan](content/raven/spiritual-occult-esoteric/modern-occult-neopagan.md) — 20th- and 21st-century occult and Neopagan Raven traditions (modern).
 - [Raven Comparative Antiquity](content/comparative/raven-comparative-antiquity.md) — Cross-cultural comparison (Norse, Celtic, Greco-Roman, Egyptian, Mesopotamian).
+- [Raven Esoteric and Philosophical Traditions](content/raven/esoteric-philosophical-symbolic.md) — Alchemy, hermetics, philosophical dimensions, symbolic synthesis.
 
 ## 5. Raven Oral Histories — Haida and Tlingit Light Stories
 
@@ -80,6 +90,22 @@ Folder: [content/comparative/](content/comparative/)
 - [Topology Layer](content/comparative/topology-layer.md) — How the same space has been bounded, named, mapped, owned, and spiritually ordered across eras.
 - [Raven Comparative Antiquity](content/comparative/raven-comparative-antiquity.md) — Norse, Celtic, Greco-Roman, Egyptian, Mesopotamian raven traditions.
 - [Epistemology Layer](content/epistemology-layer.md) — Epistemological analysis of how knowledge is known across all domains in the corpus.
+- [Comparative Themes](content/raven/comparative-themes/) — Deep cross-linking themes:
+
+  - [Light-Bringer vs Death Omen](content/raven/comparative-themes/light-bringer-vs-death-omen.md) — Comparative motif of Raven as bringer of light vs. omen of death.
+  - [Trickster-Creator Paradox](content/raven/comparative-themes/trickster-creator-paradox.md) — Raven as simultaneously trickster and creator.
+  - [Thought-Memory Prophecy](content/raven/comparative-themes/thought-memory-prophecy.md) — Raven as bringer of thought, memory, and prophetic knowledge.
+  - [Blackening and Transformation](content/raven/comparative-themes/blackening-transformation.md) — The motif of blackening as transformative process.
+  - [Ontology of the Raven Archetype](content/raven/comparative-themes/ontology-of-the-raven-archetype.md) — Structural analysis of Indigenous vs. colonial ontologies.
+
+## 7. Sources
+
+Folder: [sources/](sources/)
+
+- [Index](sources/index.md) — Master annotated bibliography and source registry.
+- [Northwest Coast Ethnography](sources/nw-coast-ethnography.md) — Core ethnographic sources for Northwest Coast Raven and Indigenous traditions.
+- [Alchemy and Jung](sources/alchemy-jung.md) — Sources for early modern alchemy and Jungian psychological interpretation.
+- [Classical Texts](sources/classical-texts.md) — Sources for Greco-Roman, Norse, Mesopotamian, and East Asian classical traditions.
 
 ## Quick Start (under 2 minutes)
 
@@ -98,7 +124,9 @@ Folder: [content/comparative/](content/comparative/)
 | Tlingit | [content/tlingit/](content/tlingit/) | [Tlingit Raven Steals Light](content/tlingit/tlingit-raven-light.md) |
 | Raven | [content/raven/](content/raven/) | [Raven Trickster Archetype](content/raven/raven-trickster-archetype.md) |
 | Comparative | [content/comparative/](content/comparative/) | [Haida vs Tlingit Light](content/comparative/haida-vs-tlingit-light.md) |
+| analytical layers | [content/epistemology-layer.md](content/epistemology-layer.md) | [Epistemology Layer](content/epistemology-layer.md) |
 
 ## Navigation
 
 All concept files use relative Markdown links. Follow links between concepts to explore the corpus.
+

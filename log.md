@@ -51,3 +51,33 @@ generated: 2026-12-27
 ## DONE
 
 All five domains substantially covered. Haida vs Tlingit light stories have explicit comparison concept. index.md + log.md (with DONE) exist. Corpus ready for commit and push to MetatronAngelAgent/beacon-hill-lekwungen-raven.
+
+## Phase 4: Population & Cross-Linking (2026-12-27)
+
+- Created 33 new concept files across five subfolders under `content/raven/`:
+  - `content/raven/nw-coast/` — 5 files: haida-nankilslas.md, tlingit-yeil.md, tsimshian-txamsem.md, coast-salish-straits.md, other-nw-coast.md
+  - `content/raven/other-indigenous/` — 3 files: arctic-inuit-yupik.md, plains-southwest-apache.md, california-basin.md
+  - `content/raven/historical-old-world/` — 5 files: norse-huginn-muninn.md, celtic-morrigan-badb-bran.md, greco-roman-apollo.md, mesopotamian-flood-omens.md, east-asian-three-legged-crow.md
+  - `content/raven/spiritual-occult-esoteric/` — 2 files: shamanic-psychopomp.md, modern-occult-neopagan.md
+  - `content/raven/comparative-themes/` — 5 files: light-bringer-vs-death-omen.md, trickster-creator-paradox.md, thought-memory-prophecy.md, blackening-transformation.md, ontology-of-the-raven-archetype.md
+
+- Created 4 source group files under `sources/`:
+  - `sources/index.md` — master annotated bibliography / source registry
+  - `sources/nw-coast-ethnography.md` — Northwest Coast ethnography sources
+  - `sources/alchemy-jung.md` — Alchemy and Jung sources
+  - `sources/classical-texts.md` — Classical texts sources
+
+- Updated `index.md` to include new subfolder navigation under raven/ (nw-coast, other-indigenous, historical-old-world, spiritual-occult-esoteric, comparative-themes) and added Comparative Analysis section with all analytical layers and comparative themes.
+
+- Created dense relative links between concepts:
+  - Raven traditions ↔ comparative themes (light-bringer, trickster-paradox, thought-memory, blackening, ontology)
+  - Nigredo / Jungian Shadow ↔ blackening motifs in Tlingit & Apollo stories
+  - Huginn/Muninn (Thought/Memory) ↔ knowledge & prophecy themes in NW Coast material
+  - Place (Meegan) ↔ Peoples (Lekwungen) ↔ Colonial Law ↔ Ontology/Topology
+  - Light-bringer function ↔ culture-hero function ↔ trickster paradox
+
+- Verified all concept files have proper OKF v0.3 YAML frontmatter (required non-empty `type` field, title, description, tags, sources, generated date).
+- Verified relative Markdown links connect concepts across all domains.
+- Flagged restricted/living knowledge: modern-occult-neopagan.md explicitly labeled as modern material; Songhees Nation territory page links to living knowledge kept by knowledge-holders.
+
+Append new entry above.
