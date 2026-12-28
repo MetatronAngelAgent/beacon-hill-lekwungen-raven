@@ -38,7 +38,7 @@ Today, the Songhees and Xwsepsum Nations continue to revitalize Lekwungen langua
 - See [[place/beacon-hill-meegan.md|Beacon Hill / Meegan]] for the place.
 - See [[Songhees Nation]] for the contemporary nation.
 - See [[place/camas-prairie.md|Camas Prairie]] for the food economy.
-- See [[comparative/ontology-layer.md|Comparative Ontology Layer]] for worldview comparisons.
+- See [[etymology-ontology-topology/ontology-layer.md|Ontology Layer]] for worldview comparisons.
 
 [^1]: Capital Regional District, "Signs of Lekwungen - Beacon Hill 'Lookout' Site," https://www.crd.ca/programs-services/arts-culture/find-landmarks-public-art/signs-lekwungen-beacon-hill-lookout-site
 [^2]: Lekwungen People and Territory (School District 61), https://ied.sd61.bc.ca/wp-content/uploads/sites/112/2020/11/Lekwungen-People-and-Territory.pdf

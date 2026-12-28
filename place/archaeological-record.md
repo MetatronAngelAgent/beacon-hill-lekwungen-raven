@@ -29,6 +29,6 @@ CRD archaeological monitoring during pathway and facility construction. Songhees
 
 - See [[Beacon Hill / Meegan]] for the place overview.
 - See [[Lekwungen People]] for the people context.
-- See [[placename/mekwan-toponymy]] for name analysis (note: canonical path etymology-ontology-topology/meeqan-toponymy.md).
+- See [[etymology-ontology-topology/meeqan-toponymy.md|Meeqan Toponymy]] for name analysis (note: canonical path etymology-ontology-topology/meeqan-toponymy.md).
 
 [^1]: Lekwungen People and Territory (School District 61), https://ied.sd61.bc.ca/wp-content/uploads/sites/112/2020/11/Lekwungen-People-and-Territory.pdf

@@ -59,8 +59,8 @@ Raven is the perfect archetype for this ontology comparison because:
 ## Related Concepts
 
 - See [[place/beacon-hill-meegan.md|Beacon Hill / Meegan]] for the specific site of ontology collision.
-- See [[law/colonial-land-imposition.md|Colonial Land Imposition]] for how the imposition happened.
-- See [[law/ongoing-legal-consequences.md|Ongoing Legal Consequences]] for contemporary implications.
+- See [[colonial-law/colonial-land-imposition.md|Colonial Land Imposition]] for how the imposition happened.
+- See [[colonial-law/ongoing-legal-consequences.md|Ongoing Legal Consequences]] for contemporary implications.
 - See [[peoples/lekwungen.md|Lekwungen]] — Indigenous ontology of land.
 - See [[etymology-ontology-topology/meeqan-toponymy.md|Meeqan Toponymy]] — Meeqan name origin.
 
