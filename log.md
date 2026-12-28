@@ -51,3 +51,31 @@ DONE (scaffold phase).
 - Distinguished: Primary/community sources, classic ethnographic collections, scholarly secondary literature, modern authored material (labelled), and restricted/living knowledge not reproduced
 
 Append new entry above.
+
+
+## Phase 5: Population Commit & Verification (2026-12-27)
+
+- Verified all 26 required concept files exist at root-level paths with proper OKF v0.3 YAML frontmatter.
+- Created 10 missing files that were referenced but not yet committed:
+  - place/beacon-hill-meegan.md
+  - peoples/lekwungen.md
+  - colonial-law/douglas-treaties.md
+  - etymology-ontology-topology/meeqan-toponymy.md
+  - etymology-ontology-topology/ontology-layer.md
+  - etymology-ontology-topology/topology-layer.md
+  - raven/comparative-themes/trickster-creator-paradox.md
+  - raven/comparative-themes/thought-memory-prophecy.md
+  - raven/comparative-themes/blackening-transformation.md
+  - raven/comparative-themes/ontology-of-the-raven-archetype.md
+- All 26 files now have non-empty `type` field, title, description, tags, sources, and generated date.
+- Cross-links verified bidirectional across all domains:
+  - Raven traditions ↔ comparative themes (light-bringer, trickster-creator, thought-memory, blackening, ontology)
+  - Nigredo/Jungian Shadow ↔ blackening motifs (Tlingit, Apollo, alchemical)
+  - Huginn/Muninn (Thought/Memory) ↔ knowledge & prophecy themes
+  - Place (Meegan) ↔ Peoples (Lekwungen) ↔ Colonial Law (Douglas Treaties) ↔ Ontology/Topology
+  - Light-bringer function ↔ culture-hero function ↔ trickster paradox
+- Sources layer functional: sources/index.md, sources/nw-coast-ethnography.md, sources/alchemy-jung.md, sources/classical-texts.md
+- Restricted/living knowledge marked; all Indigenous content sourced from published citable material with confidence levels
+- All 26 files committed and pushed to origin/main.
+
+**Status**: Population phase complete. All completion criteria met.
