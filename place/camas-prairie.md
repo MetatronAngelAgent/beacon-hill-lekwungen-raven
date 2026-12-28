@@ -3,10 +3,8 @@ type: concept
 title: Camas Prairie
 description: The camas meadows of Beacon Hill, a cultivated food source and trade good of the Lekwungen people.
 tags: [place, camas, food-economy, lekwungen, cultivation]
+sources: [https://www.fbhp.ca/Canas-Country, https://ojs.library.ubc.ca/index.php/bcstudies/article/view/196312]
 generated: 2026-12-27
-sources:
-  - https://www.fbhp.ca/Canas-Country
-  - https://ojs.library.ubc.ca/index.php/bcstudies/article/view/196312
 ---
 
 # Camas Prairie
@@ -31,9 +29,9 @@ The park was imposed on the place known as Meegan. This disrupted camas cultivat
 
 ## Links
 
-- See [Beacon Hill / Meegan](./beacon-hill-meegan.md) for the place.
-- See [Lekwungen People](../peoples/lekwungen.md) for the people.
-- See [Colonial Land Imposition](../law/colonial-land-imposition.md) for the takeover.
+- See [[Beacon Hill / Meegan]] for the place.
+- See [[Lekwungen People]] for the people.
+- See [[Colonial Land Imposition]] for the takeover.
 
 [^1]: Friends of Beacon Hill Park, "Camas Country," https://www.fbhp.ca/Canas-Country
 [^2]: BC Studies, "Camas Nullius?," https://ojs.library.ubc.ca/index.php/bcstudies/article/view/196312

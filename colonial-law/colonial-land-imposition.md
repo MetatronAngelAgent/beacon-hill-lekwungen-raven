@@ -3,10 +3,8 @@ type: concept
 title: Colonial Land Imposition
 description: How Beacon Hill Park was imposed on Lekwungen land despite treaty promises.
 tags: [law, colonialism, land-imposition, park, lekwungen, victoria]
+sources: [https://ojs.library.ubc.ca/index.php/bcstudies/article/view/196312, https://www.fbhp.ca/Canas-Country]
 generated: 2026-12-27
-sources:
-  - https://ojs.library.ubc.ca/index.php/bcstudies/article/view/196312
-  - https://www.fbhp.ca/Canas-Country
 ---
 
 # Colonial Land Imposition
@@ -33,9 +31,9 @@ The camas cultivation that shaped the land was disrupted.[^2]
 
 ## Links
 
-- See [Douglas Treaties](./douglas-treaties.md) for the broken promises.
-- See [Camas Prairie](../place/camas-prairie.md) for what was lost.
-- See [Beacon Hill / Meegan](../place/beacon-hill-meegan.md) for the place.
+- See [[Douglas Treaties]] for the broken promises.
+- See [[Camas Prairie]] for what was lost.
+- See [[Beacon Hill / Meegan]] for the place.
 
 [^1]: Friends of Beacon Hill Park, "Camas Country," https://www.fbhp.ca/Canas-Country
 [^2]: BC Studies, "Camas Nullius?," https://ojs.library.ubc.ca/index.php/bcstudies/article/view/196312

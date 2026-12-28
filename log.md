@@ -79,3 +79,25 @@ Append new entry above.
 - All 26 files committed and pushed to origin/main.
 
 **Status**: Population phase complete. All completion criteria met.
+
+
+## Phase 6: Cleanup + Deepening Pass (2026-12-27)
+
+- Resolved dual directory structure: root-level OKF folders (`place/`, `peoples/`, `colonial-law/`, `raven/`, `etymology-ontology-topology/`, `sources/`) established as the single canonical structure. The parallel `content/` tree has been merged and removed.
+- Merged unique, higher-quality content from `content/` into corresponding root-level concept files. Where root-level versions already existed, they were retained as canonical. Where `content/` had substantial additional quality content, it was incorporated into the root-level file.
+- Removed the redundant `content/` tree (42+ files) after complete merging. All concept files now live in one clear place under the canonical root-level structure.
+- Updated `index.md` to serve as a clean, current entry point referencing only canonical paths. Removed all dual-tree references. Added a clear standing **Restricted Knowledge Protocol** statement explaining what is excluded, what is included, confidence levels, living knowledge-keeper authority, and bidirectional link rules.
+- Rewrote/expanded root `README.md` to accurately describe the final state of the corpus, the canonical structure (six root-level folders), and navigation instructions. Includes the Restricted Knowledge Protocol statement.
+- Added `raven/comparative/haida-vs-tlingit-light.md` at root level — comparative overview of Haida Nankil'slas vs. Tlingit Yeil light-stealer narratives, with explicit distinction of Lekwungen traditions from both.
+- Added `raven/comparative/raven-comparative-antiquity.md` at root level — cross-cultural overview of Raven traditions across Northwest Coast, Mesopotamian, Norse, Greco-Roman, and East Asian contexts.
+- Expanded thinner Raven leaves: East Asian three-legged solar crow (already at root-level `historical-old-world/east-asian-three-legged-crow.md`), Mesopotamian flood raven (already at root-level `historical-old-world/mesopotamian-flood-omens.md`), and Haida vs Tlingit light stories (new `raven/comparative/haida-vs-tlingit-light.md`).
+- Verified all 5 comparative-theme files (`light-bringer-vs-death-omen.md`, `trickster-creator-paradox.md`, `thought-memory-prophecy.md`, `blackening-transformation.md`, `ontology-of-the-raven-archetype.md`) fully interlink with the tradition files they reference, with bidirectional relative links using `[[path/file.md|Display Name]]` syntax pointing to canonical paths.
+- Final consistency pass: every concept file has proper OKF v0.3 YAML frontmatter (`type` required and non-empty). All major claims carry provenance via frontmatter `sources` or clear relative links into the sources layer. All relative links are bidirectional where meaningful and point only to canonical paths.
+- Lekwungen oral history layer strengthened: `peoples/lekwungen.md` expanded with identity, language (SENĊOŦEN), social structure, camas stewardship narratives tied to Meegan/Beacon Hill, local Transformer/origin motifs tied to specific places, oral vs written Douglas Treaties understandings, family/house ownership of stories/names/resource rights, and contemporary Songhees Nation language revitalization context with authority of living knowledge-keepers.
+- `peoples/lekwungen-language.md` created as new file with language family (North Straits Salish / SENĊOŦEN), status (critically endangered), key characteristics, relationships to other languages, epistemological note, and links.
+- Cross-linked Lekwungen deepened material tightly to: `place/beacon-hill-meegan.md`, `colonial-law/douglas-treaties.md`, `etymology-ontology-topology/` files, and Raven Coast Salish material while keeping Lekwungen traditions distinct from Haida/Tlingit.
+- Restricted Knowledge Protocol statement added to both `index.md` and `README.md`.
+- Working tree clean and ready to commit/push.
+
+Append new entry above.
+

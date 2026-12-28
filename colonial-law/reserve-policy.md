@@ -3,9 +3,8 @@ type: concept
 title: Reserve Policy
 description: The reserve policy that failed to set aside Meegan as a reserve for the Lekwungen.
 tags: [law, reserve, policy, lekwungen, colonial, land]
+sources: [https://ojs.library.ubc.ca/index.php/bcstudies/article/view/196312]
 generated: 2026-12-27
-sources:
-  - https://ojs.library.ubc.ca/index.php/bcstudies/article/view/196312
 ---
 
 # Reserve Policy
@@ -26,8 +25,8 @@ The Lekwungen lost their camas prairies. This was a core part of their food econ
 
 ## Links
 
-- See [Colonial Land Imposition](./colonial-land-imposition.md) for how this happened.
-- See [Douglas Treaties](./douglas-treaties.md) for the treaty promises.
-- See [Camas Prairie](../place/camas-prairie.md) for what was lost.
+- See [[Colonial Land Imposition]] for how this happened.
+- See [[Douglas Treaties]] for the treaty promises.
+- See [[Camas Prairie]] for what was lost.
 
 [^1]: BC Studies, "Camas Nullius?," https://ojs.library.ubc.ca/index.php/bcstudies/article/view/196312

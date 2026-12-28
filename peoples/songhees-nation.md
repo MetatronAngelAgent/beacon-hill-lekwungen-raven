@@ -3,10 +3,8 @@ type: concept
 title: Songhees Nation
 description: The Songhees Nation is the contemporary Indigenous nation representing the Lekwungen people in Victoria, BC.
 tags: [peoples, songhees, contemporary, indigenous, nation, victoria, lekwungen]
+sources: [https://www.songheesnation.ca/community/l-k-ng-n-traditional-territory, https://fbhp.ca/Lekwungen-History]
 generated: 2026-12-27
-sources:
-  - https://www.songheesnation.ca/community/l-k-ng-n-traditional-territory
-  - https://fbhp.ca/Lekwungen-History
 ---
 
 # Songhees Nation
@@ -31,9 +29,9 @@ The Songhees pursue land claims and reconciliation with the BC and Canadian gove
 
 ## Links
 
-- See [Lekwungen People](../peoples/lekwungen.md) for the broader people group.
-- See [Beacon Hill / Meegan](./beacon-hill-meegan.md) for the place.
-- See [Colonial Land Imposition](../law/colonial-land-imposition.md) for historical context.
+- See [[Lekwungen People]] for the broader people group.
+- See [[Beacon Hill / Meegan]] for the place.
+- See [[Colonial Land Imposition]] for historical context.
 
 [^1]: Lekwungen People and Territory (School District 61), https://ied.sd61.bc.ca/wp-content/uploads/sites/112/2020/11/Lekwungen-People-and-Territory.pdf
 [^2]: Songhees Nation, "lək̓ʷəŋən Traditional Territory," https://www.songheesnation.ca/community/l-k-ng-n-traditional-territory

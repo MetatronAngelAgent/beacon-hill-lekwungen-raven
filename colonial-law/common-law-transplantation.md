@@ -3,10 +3,8 @@ type: concept
 title: British Common Law Transplantation
 description: How British common law, equity, and colonial administrative practice were transplanted onto Vancouver Island.
 tags: [law, common-law, colonial, transplantation, equity, administrative-practice]
+sources: [https://ojs.library.ubc.ca/index.php/bcstudies/article/view/196312, https://www.fbhp.ca/Canas-Country]
 generated: 2026-12-27
-sources:
-  - https://ojs.library.ubc.ca/index.php/bcstudies/article/view/196312
-  - https://www.fbhp.ca/Canas-Country
 ---
 
 # British Common Law Transplantation
@@ -31,11 +29,11 @@ sources:
 
 ## Links
 
-- See [Hudson's Bay Company Context](./hudsons-bay-context.md) for HBC's role.
-- See [Douglas Treaties](./douglas-treaties.md) for treaty details.
-- See [Colonial Land Imposition](./colonial-land-imposition.md) for legal analysis.
-- See [Reserve Policy](./reserve-policy.md) for reserve system context.
-- See [Ongoing Legal Consequences](./ongoing-legal-consequences.md) for contemporary effects.
+- See [[Hudson's Bay Company Context]] for HBC's role.
+- See [[Douglas Treaties]] for treaty details.
+- See [[Colonial Land Imposition]] for legal analysis.
+- See [[Reserve Policy]] for reserve system context.
+- See [[Ongoing Legal Consequences]] for contemporary effects.
 
 [^1]: Legal historical analysis of British common law transplantation on Vancouver Island.
 [^2]: BC Studies "Camas Nullius?" and related scholarship.

@@ -3,11 +3,8 @@ type: concept
 title: Lekwungen Language
 description: The Lekwungen language as a North Straits Salish dialect, its relationship to SENĆOŦEN, and revitalization efforts.
 tags: [peoples, language, lekwungen, songhees, north-straits-salish, sencoten, revitalization]
+sources: [https://www.songheesnation.ca/community/l-k-ng-n-traditional-territory, https://ied.sd61.bc.ca/wp-content/uploads/sites/112/2020/11/Lekwungen-People-and-Territory.pdf]
 generated: 2026-12-27
-sources:
-  - https://www.songheesnation.ca/community/l-k-ng-n-traditional-territory
-  - https://ied.sd61.bc.ca/wp-content/uploads/sites/112/2020/11/Lekwungen-People-and-Territory.pdf
-  - https://www.fbhp.ca/Lekwungen-History
 ---
 
 # Lekwungen Language
@@ -43,10 +40,10 @@ sources:
 
 ## Links
 
-- See [Lekwungen People](../peoples/lekwungen.md) for the people.
-- See [Songhees Nation](../peoples/songhees-nation.md) for contemporary nation.
-- See [Meegan Toponymy](../place/meeqan-toponymy.md) for place-name analysis.
-- See [Etymology Layer](../comparative/etymology-layer.md) for etymological analysis.
+- See [[Lekwungen People]] for the people.
+- See [[Songhees Nation]] for the contemporary nation.
+- See [[Meeqan Toponymy]] for place-name analysis.
+- See [[Etymology Layer]] for etymological analysis.
 
 [^1]: Lekwungen People and Territory (SD61) and Songhees Nation.
 [^2]: Language documentation and revitalization programs.

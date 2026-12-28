@@ -3,11 +3,8 @@ type: concept
 title: Ongoing Legal Consequences
 description: Contemporary legal and political consequences of colonial land imposition at Beacon Hill / Meegan.
 tags: [law, contemporary, aboriginal-title, treaty-interpretation, reconciliation, co-management]
+sources: [https://ojs.library.ubc.ca/index.php/bcstudies/article/view/196312, https://www.songheesnation.ca/community/l-k-ng-n-traditional-territory, https://www.crd.ca/programs-services/arts-culture/find-landmarks-public-art/signs-lekwungen-beacon-hill-lookout-site]
 generated: 2026-12-27
-sources:
-  - https://ojs.library.ubc.ca/index.php/bcstudies/article/view/196312
-  - https://www.songheesnation.ca/community/l-k-ng-n-traditional-territory
-  - https://www.crd.ca/programs-services/arts-culture/find-landmarks-public-art/signs-lekwungen-beacon-hill-lookout-site
 ---
 
 # Ongoing Legal Consequences
@@ -39,10 +36,10 @@ sources:
 
 ## Links
 
-- See [Douglas Treaties](./douglas-treaties.md) for treaty details.
-- See [Colonial Land Imposition](./colonial-land-imposition.md) for historical context.
-- See [Reserve Policy](./reserve-policy.md) for reserve system analysis.
-- See [Ontology Layer](../comparative/ontology-layer.md) for worldview collision analysis.
+- See [[Douglas Treaties]] for treaty details.
+- See [[Colonial Land Imposition]] for historical context.
+- See [[Reserve Policy]] for reserve system analysis.
+- See [[Ontology Layer]] for worldview collision analysis.
 
 [^1]: BC Studies "Camas Nullius?" and legal scholarship.
 [^2]: Songhees Nation and BC Treaty Process.
