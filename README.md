@@ -1,20 +1,39 @@
-# beacon-hill-lekwungen-raven
+# Beacon Hill / Lekwungen / Raven — Open Knowledge Corpus
 
-Open Knowledge Format (OKF v0.3) knowledge corpus: Beacon Hill / Meegan, Lekwungen peoples, British colonial law, Raven oral histories & spiritual significance across Northwest Coast + antiquity.
+**OKF v0.3** knowledge bundle.
+
+## Scope
+
+- **Place**: Beacon Hill / Meegan (Victoria, BC) — geography, ecology (Garry oak + camas), Indigenous place-names, colonial history, living significance.
+- **Peoples**: Lekwungen (Songhees & Xʷsepsəm / Esquimalt) — identity, territory, language, stewardship, Douglas Treaties, contemporary presence.
+- **Colonial Law**: British common law transplantation, treaties, park reservation, ongoing title implications.
+- **Raven**: Full comparative treatment
+  - Northwest Coast (Haida Nankil’slas, Tlingit Yéil, Tsimshian Txamsem, Coast Salish, others)
+  - Other Indigenous traditions (Arctic, Plains/Southwest, California/Basin)
+  - Historical Old World (Norse Huginn & Muninn, Celtic Morrígan/Badb/Brân, Greco-Roman Apollo, Mesopotamian, East Asian three-legged solar crow)
+  - Spiritual / Occult / Esoteric (Alchemy Nigredo / *corvus*, Jungian Shadow integration, shamanic psychopomp, modern occult)
+- **Etymology · Epistemology · Ontology · Topology**: Names, ways of knowing, collision of relational vs cadastral ontologies, spatial/legal bounding of the same land.
 
 ## Structure
 
-- `index.md` — orientation for new readers (under 2 minutes).
-- `log.md` — research and synthesis log; ends with DONE.
-- `content/` — concept files organized by domain:
-  - `place/` — Beacon Hill / Meegan geography and toponymy
-  - `peoples/` — Lekwungen and Songhees Nation
-  - `law/` — Douglas Treaties, colonial land imposition, reserve policy
-  - `haida/` — Haida Raven light stories
-  - `tlingit/` — Tlingit Raven light stories
-  - `raven/` — Raven trickster archetype and spiritual significance
-  - `comparative/` — Haida vs Tlingit comparison, etymology, ontology, topology
+```
+index.md
+log.md
+place/
+peoples/
+colonial-law/
+raven/
+  nw-coast/
+  other-indigenous/
+  historical-old-world/
+  spiritual-occult-esoteric/
+  comparative-themes/
+etymology-ontology-topology/
+sources/
+```
 
-## Navigation
+All concept files use YAML frontmatter with required `type` field and relative linking. Provenance is mandatory.
 
-All concept files use relative Markdown links and YAML frontmatter. Start with [index.md](./index.md).
+Parent project: OpenKnowledge.
+
+Repo: https://github.com/MetatronAngelAgent/beacon-hill-lekwungen-raven
